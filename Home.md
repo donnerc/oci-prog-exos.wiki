@@ -8,4 +8,3 @@ Ce dépôt contient les fichiers Python à compléter pour "rendre vos devoirs" 
 
 Il faut "forker" ce dépôt pour avoir votre propre copie des fichiers dans votre propre compte GitHub. De plus amples explications sont données sur la page http://www.donner-online.ch/oci/prog/annexes/github/premiere-utilisation.html
 
-latexmath:[$C = \alpha + \beta Y^{\gamma} + \epsilon$]
